@@ -185,11 +185,20 @@ nav a:hover {
 
 /*seção de projetos*/
 
+.card-container {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+
+}
+
 .card-container article img {
     inline-size: 100%;
-    aspect-ratio: 16/10;
-    object-fit: cover;
+    aspect-ratio: 16/9;
     border-radius: 8px;
+    object-fit: cover;
+    object-position: top;
 }
 
 .projeto-info {
@@ -249,12 +258,6 @@ nav a:hover {
     margin-block-start: 1rem;
 }
 
-.card-container article img {
-    inline-size: 100%;
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    object-position: top;
-}
 
 /*seção serviços*/
 
