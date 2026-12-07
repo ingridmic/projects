@@ -1,0 +1,307 @@
+/*reset geral*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/*variáveis de cores (tema claro e escuro) e fontes*/
+:root {
+      --fundo: #F7F4EF;
+      --fundo-card: #E6DDD0;
+      --destaque: #8A5A2B;
+      --texto: #2B2622;
+      --texto-suave: #5C5248;
+      --texto-botao: #F7F4EF;
+      --borda: rgba(43, 38, 34, 0.12);
+
+      --fonte-titulos: 'Fraunces', serif;
+      --fonte-textos: 'Nunito', sans-serif;
+
+      --peso-titulo: 600;
+
+      --h1: 2.75rem;
+      --h2: 2rem;
+      --h3: 1.35rem;
+
+      --strong: 1.1rem;
+      --span: 0.85rem;
+}
+
+body.tema-escuro {
+      --fundo: #1C1A17;
+      --fundo-card: #2A2622;
+      --destaque: #E0A96D;
+      --texto: #F2EEE8;
+      --texto-suave: #C2B8AC;
+      --texto-botao: #1C1A17;
+      --borda: rgba(242, 238, 232, 0.12);
+}
+
+/*estilos gerais*/
+body {
+    background-color: var(--fundo);
+    color: var(--texto);
+    font-family: var(--fonte-textos);
+    line-height: 1.6;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3, .nome-galeria {
+      font-family: var(--fonte-titulos);
+      font-weight: var(--peso-titulo);
+      line-height: 1.2;
+}
+
+.nome-galeria {
+    color: var(--destaque);
+    font-size: 1.35rem;
+    letter-spacing: -0.01em;
+
+    text-decoration: none;
+    text-underline-offset: 3px;
+    transition: opacity 0.3s ease;
+}
+
+.nome-galeria:hover {
+    opacity: 0.8;
+}
+
+/*cabeçalho (header)*/
+header {
+    margin-inline: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    padding-block: 1.5rem;
+    padding-inline: 1.3rem;
+    border-block-end: 1px solid var(--borda);
+}
+
+#botao-tema {
+    font: inherit;
+    cursor: pointer;
+
+    background-color: transparent;
+    color: var(--destaque);
+    border: 1.5px solid var(--destaque);
+    border-radius: 999px;
+    font-weight: 600;
+
+    padding-block: 0.6rem;
+    padding-inline: 1.2rem;
+
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+#botao-tema:hover {
+      background-color: var(--destaque);
+      color: var(--texto-botao);
+}
+
+/*conteúdo principal e início*/
+.inicio {
+    text-align: center;
+    padding: 3rem 3.2rem 2rem;
+}
+
+.inicio h1 {
+      font-size: var(--h1);
+      margin-block-end: 14px;
+}
+
+.inicio p {
+      font-size: 1.125rem;
+      color: var(--texto-suave);
+}
+
+/*botões de filtro*/
+.filtros {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 0.8rem;
+      margin-block-end: 2.5rem;
+}
+
+.filtros button {
+    font-family: var(--fonte-textos);
+    font-weight: 600;
+    font-size: 0.95rem;
+
+    padding-block: 0.6rem;
+    padding-inline: 1.4rem;
+
+    border-radius: 999px;
+    border: 1.5px solid var(--destaque);
+
+    background-color: transparent;
+    color: var(--texto);
+    cursor: pointer;
+
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+.filtros button:hover {
+    background-color: var(--fundo-card);
+    transform: translateY(-1px);
+}
+
+.filtros button.ativo {
+    background-color: var(--destaque);
+    color: var(--texto-botao);
+}
+
+/*galeria*/
+/*classe para o javascript esconder os cards filtrados*/
+.galeria figure.escondido {
+    display: none; 
+}
+
+.galeria {
+    max-inline-size: 1100px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-inline: auto;
+    padding-inline: 1.5rem;
+}
+
+.galeria img {
+    inline-size: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.galeria figure {
+    display: flex;
+    flex-direction: column;
+
+    border: 1px solid var(--borda);
+    background-color: var(--fundo-card);
+    border-radius: 14px;
+    overflow: hidden;
+
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.3s ease;
+}
+
+.galeria figure:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(43, 38, 34, 0.12);
+}
+
+.galeria figcaption {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+    padding: 16px 18px 18px;
+}
+
+.galeria figcaption strong {
+      font-size: var(--strong);
+}
+
+.galeria figcaption span {
+    color: var(--texto-suave);
+    font-size: var(--span);
+}
+
+/*seção sobre*/
+
+.sobre {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 1.5rem;
+
+    background-color: var(--fundo-card);
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+
+    max-inline-size: 760px;
+    margin-inline: auto;
+    margin-block: 3rem;
+    padding-block: 2.3rem;
+    padding-inline: 1.8rem;
+
+    transition: background-color 0.3s ease;
+}
+
+.sobre h2 {
+    font-size: var(--h2);
+}
+
+.sobre p {
+    font-size: 1.02rem;
+    color: var(--texto-suave);
+}
+
+/*rodapé*/
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 24px 20px 36px;
+    color: var(--texto-suave);
+    font-size: 0.9rem;
+
+    border-top: 1px solid var(--borda);
+}
+
+footer a {
+    display: inline-block;
+    padding-block: 0.4rem;
+    padding-inline: 1rem;
+
+    border-radius: 999px;
+    background-color: var(--fundo-card);
+    color: var(--destaque);
+    border: 1px solid var(--borda);
+    font-weight: 600;
+    text-decoration: none;
+
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+}
+
+footer a:hover {
+    background-color: var(--destaque);
+    color: var(--texto-botao);
+    transform: translateY(-2px);
+}
+
+/*responsividade para dispositivos móveis*/
+
+@media (max-width: 768px) {
+
+    :root {
+        --h1: 2rem;
+        --h2: 1.6rem;
+        --strong: 1rem;
+        --span: 0.875rem;
+    }
+    
+    header {
+        padding-block: 1.2rem;
+        padding-inline: 1rem;
+    }
+
+    .nome-galeria {
+        font-size: 1.15rem;
+    }
+
+    .inicio {
+        padding: 2.3rem 1rem 1.5rem;
+    }
+
+    .sobre {
+        padding-block: 1.5rem;
+        padding-inline: 1.2rem;
+        
+        margin-inline: 0.8rem;
+    }
+}

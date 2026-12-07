@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600&family=Nunito:wght@400;600&display=swap"
+    rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Galeria - Olhar sobre patas</title>
+</head>
+<body>
+    <!--header-->
+    <header>
+        <a href="#inicio" class="nome-galeria">Olhar sobre patas</a>
+        <button type="button" id="botao-tema">Tema escuro</button>
+    </header>
+
+    <!--main-->
+    <main>
+        <!--seção inicio-->
+        <section class="inicio" id="inicio">
+            <h1>Olhar sobre patas</h1>
+            <p>
+                Dos sofás às savanas: animais domésticos e selvagens em fotos.
+            </p>
+        </section>
+
+        <!--filtros-->
+        <div class="filtros" role="group" aria-label="Filtrar fotos por categoria">
+            <button type="button" data-filtro="todos" class="ativo">Todos</button>
+            <button type="button" data-filtro="domesticos">Domésticos</button>
+            <button type="button" data-filtro="selvagens">Selvagens</button>
+        </div>
+
+        <!--seção fotos animais domésticos-->
+        <section class="galeria">
+            <figure data-categoria="domesticos">
+                <img src="img/primeira_foto_domestico.jpg" alt="Cão segurando flor com a boca">
+                <figcaption>
+                    <strong>Cão segurando flor</strong>
+                    <span>Foto de Celine Sayuri Tagami na Unsplash</span>
+                </figcaption>
+            </figure>
+
+            <figure data-categoria="domesticos">
+                <img src="img/segunda_foto_domestico.jpg" alt="Cão olhando">
+                <figcaption>
+                    <strong>Bulldog francês de capuz</strong>
+                    <span>Foto de Celine Sayuri Tagami na Unsplash</span>
+                </figcaption>
+            </figure>
+
+            <figure data-categoria="domesticos">
+                <img src="img/terceira_foto_domestico.jpg" alt="Gato com a cabeça inclinada para cima">
+                <figcaption>
+                    <strong>Gatinho levantando a pata</strong>
+                    <span>Foto de Alvan Nee na Unsplash</span>
+                </figcaption>
+            </figure>
+
+            <figure data-categoria="domesticos">
+                <img src="img/quarta_foto_domestico.jpg" alt="Gato com a boca aberta">
+                <figcaption>
+                    <strong>Gatinho malhado bocejando</strong>
+                    <span>Foto de Loan na Unsplash</span>
+                </figcaption>
+            </figure>
+
+            <figure data-categoria="domesticos">
+                <img src="img/quinta_foto_domestico.jpg" alt="Gato olhando para a câmera">
+                <figcaption>
+                    <strong>Gato branco curioso</strong>
+                    <span>Foto de hang niu na Unsplash</span>
+                </figcaption>
+            </figure>
+        
+
+        <!--seção fotos animais selvagens-->
+            <figure data-categoria="selvagens">
+                <img src="img/primeira_foto_selvagem.jpg" alt="Hiena olhando para a câmera">
+                <figcaption>
+                    <strong>Hiena-malhada na trilha</strong>
+                    <span>Foto de Pierre Lemos na Unsplash</span>
+                </figcaption>
+            </figure>
+
+            <figure data-categoria="selvagens">
+                <img src="img/segunda_foto_selvagem.jpg" alt="Lobo olhando para a câmera">
+                <figcaption>
+                    <strong>Coiote no deserto</strong>
+                    <span>Foto de Joshua Wilking na Unsplash</span>
+                </figcaption>
+            </figure>
+
+            <figure data-categoria="selvagens">
+                <img src="img/terceira_foto_selvagem.jpg" alt="Leão olhando para a câmera">
+                <figcaption>
+                    <strong>Leão caminhando na grama</strong>
+                    <span>Foto de Francesco na Unsplash</span>
+                </figcaption>
+            </figure>
+
+            <figure data-categoria="selvagens">
+                <img src="img/quarta_foto_selvagem.jpg" alt="Tigre olhando para a câmera">
+                <figcaption>
+                    <strong>Tigre-de-bengala</strong>
+                    <span>Foto de Mike Marrah na Unsplash</span>
+                </figcaption>
+            </figure>
+        </section>
+
+        <section class="sobre">
+            <h2>Sobre a galeria</h2>
+            <p>A Olhar sobre patas é uma galeria virtual com fotos de animais domésticos e selvagens, escolhidas pela beleza de cada olhar. Todas as imagens são de fotógrafos do Unsplash, com os créditos em cada foto.</p>
+    </section>
+    </main>
+
+    <!--rodapé-->
+    <footer>
+        <p>&copy; 2026 Olhar sobre patas &mdash; Galeria de animais domésticos e selvagens.</p>
+
+        <!-- Link para o projeto de Ingrid Silva -->
+        <a href="https://github.com/ingridmic/projects.git" target="_blank" rel="noopener">Projeto de Ingrid Silva</a>
+  </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
