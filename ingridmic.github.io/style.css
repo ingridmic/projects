@@ -249,6 +249,13 @@ nav a:hover {
     margin-block-start: 1rem;
 }
 
+.card-container article img {
+    inline-size: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: top;
+}
+
 /*seção serviços*/
 
 .servicos-container {
